@@ -237,8 +237,9 @@
   },
   {
    "path": "old/d9e9fc743eb4.html",
-   "title": "",
-   "description": ""
+   "title": "קטלוג עצום לבית הספר (לא פעיל) – ארכיון קטלוגים",
+   "description": "",
+   "noindex": true
   },
   {
    "path": "old/e022cbbeb748.html",
@@ -283,6 +284,6 @@
  ],
  "n_pages": 55,
  "lastmod": "2026-12-14",
- "source": "30a4882e06286f1cc150068314eff8d5938dca96",
- "context": "a6fd5aabfb517bc5"
+ "source": "5cad04447917b579379d807e9fd540bfb16a6493",
+ "context": "a7eb3cdba634a587"
 }
